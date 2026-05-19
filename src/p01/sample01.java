@@ -9,6 +9,6 @@ public class sample01 {
 		System.out.println("ソルクシーズグループ");
 
 		System.out.println("田町111");
-
+		System.out.println("三田");
 	}
 }
