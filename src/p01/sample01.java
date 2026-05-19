@@ -6,5 +6,6 @@ public class sample01 {
 		// TODO 自動生成されたメソッド・スタブ
 		System.out.println("山田太郎");
 		System.out.println(17 + "歳です");
+		System.out.println("ソルクシーズグループ");
 	}
 }
